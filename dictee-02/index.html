@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MON FRANÇAIS — Диктант 02</title>
+<meta name="description" content="Словарный диктант второго урока французского языка с автоматической проверкой.">
+<style>
+:root{--ink:#252126;--muted:#6d6670;--wine:#662d3b;--wine-dark:#4f202c;--paper:#fcfbfc;--lav:#f3f0f5;--line:#e4dfe6;--green:#286044;--red:#a13843;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box} html{min-height:100%}body{margin:0;color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper)}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}button:focus-visible,input:focus-visible{outline:3px solid #aa8796;outline-offset:3px}header{border-bottom:1px solid var(--line);background:#fff} .header-inner{max-width:1100px;margin:auto;padding:21px 30px;display:flex;justify-content:space-between;align-items:center;gap:14px}.brand{font-family:var(--serif);font-size:clamp(18px,3vw,23px);letter-spacing:.08em;color:var(--wine)} .level{font-size:13px;font-weight:650;letter-spacing:.08em;color:var(--wine)}
+main{max-width:840px;margin:auto;padding:45px 28px 60px}.label{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--wine);margin:0 0 7px}h1{font:normal clamp(40px,7vw,65px)/1.07 var(--serif);margin:0 0 13px;letter-spacing:-.03em} .intro{color:var(--muted);max-width:650px;margin:0 0 30px}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 38px #37203209;padding:clamp(20px,4vw,36px)}.overview{display:grid;grid-template-columns:repeat(3,1fr);margin:20px 0 26px;background:var(--lav);border-radius:12px;padding:17px 0}.overview>div{padding:0 15px;border-right:1px solid var(--line)}.overview>div:last-child{border:0}.metric{font:normal 28px/1.2 var(--serif);color:var(--wine);display:block}.small{font-size:13px;color:var(--muted)}h2{font:normal 29px/1.3 var(--serif);margin:0 0 9px}p{margin:0 0 15px}.instructions{padding-left:22px;margin:10px 0 25px;color:var(--muted)}.instructions li{padding:4px 0}.primary,.secondary,.text-button{padding:12px 20px;min-height:48px;border-radius:8px;font-weight:650;line-height:1.35}.primary{border:1px solid var(--wine);background:var(--wine);color:#fff}.primary:hover{background:var(--wine-dark)}.secondary{background:white;border:1px solid var(--line);color:var(--wine)}.secondary:hover{background:var(--lav)}.text-button{background:none;border:0;color:var(--muted);padding:10px 0}.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.progress-detail{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:10px;font-size:14px}.progress-track{height:6px;border-radius:5px;background:var(--lav);overflow:hidden;margin-bottom:28px}.progress-bar{height:100%;background:var(--wine);transition:width .25s}.prompt{font:normal clamp(28px,5.4vw,43px)/1.2 var(--serif);margin:8px 0 24px;min-height:54px}.hint{font-size:14px;color:var(--muted)}label{display:block;font-weight:650;font-size:14px;margin-bottom:7px}.answer{border:1px solid #c9c0cc;border-radius:9px;width:100%;min-height:60px;padding:13px 15px;background:#fff;color:var(--ink);font-size:21px}.answer:read-only{background:var(--lav)}.keyboard{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 22px}.key{min-width:37px;min-height:39px;border:1px solid var(--line);background:var(--lav);border-radius:7px;color:var(--wine);font-size:17px}.key:hover{background:#e8e1eb}.feedback{border-radius:10px;padding:16px 18px;margin:16px 0;background:var(--lav);border-left:3px solid var(--wine)}.feedback.good{background:#eff6f0;border-color:var(--green)}.feedback.bad{background:#faf0f1;border-color:var(--red)}.feedback strong{display:block;margin-bottom:4px}.feedback.good strong{color:var(--green)}.feedback.bad strong{color:var(--red)}.correct{font-weight:650}.hidden,[hidden]{display:none!important}.score-row{display:flex;gap:23px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:24px}.score-circle{height:115px;width:115px;flex-shrink:0;border-radius:50%;background:conic-gradient(var(--wine) var(--pct),var(--lav) 0);display:grid;place-items:center}.score-circle>div{width:93px;height:93px;border-radius:50%;background:white;display:grid;place-items:center;font:normal 27px var(--serif);color:var(--wine)}.score-text h2{margin-bottom:5px}.score-text p{margin:0;color:var(--muted)}.review{display:grid;gap:10px;margin:15px 0 25px}.review-item{border:1px solid var(--line);border-radius:10px;padding:14px 16px}.review-item .r-prompt{font-weight:650}.review-item .r-given{color:var(--red);font-size:14px;margin-top:3px}.review-item .r-correct{color:var(--green);font-size:15px}.footer{border-top:1px solid var(--line);max-width:840px;margin:0 auto;padding:18px 28px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:10px}.panel:focus{outline:none}@media(max-width:530px){.header-inner{padding:17px 18px}.level{font-size:11px}.brand{font-size:16px}main{padding:28px 16px 40px}.overview>div{padding:0 10px}.metric{font-size:23px}.small{font-size:12px}.actions .primary,.actions .secondary{flex:1}.score-circle{height:92px;width:92px}.score-circle>div{height:75px;width:75px}.score-row{gap:15px}.footer{padding:14px 16px}}
+.mode-pick{background:var(--lav);border-radius:10px;padding:14px 16px;margin:0 0 15px;display:grid;gap:8px}.mode-pick label{display:flex;align-items:center;gap:10px;margin:0;font-size:16px;font-weight:500;cursor:pointer}.mode-pick input{accent-color:var(--wine);width:19px;height:19px}.mode-title{color:var(--wine);font-weight:650;font-size:15px}.audio-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:-10px 0 22px}.audio-row .secondary{min-width:145px} .audio-row .secondary::before{content:'▶';margin-right:8px;font-size:12px} </style>
+</head>
+<body>
+<header><div class="header-inner"><span class="brand">MON FRANÇAIS</span><span class="level">A0–A1 / LEÇON 02</span></div></header>
+<main>
+ <p class="label">Vocabulaire · Урок 2</p>
+ <h1>Диктант</h1>
+ <p class="intro">Se présenter. Повторите личную информацию, вопросы о возрасте, глагол avoir и числительные.</p>
+ <section class="panel" id="start" tabindex="-1">
+  <h2>Лексика второго урока</h2>
+  <div class="overview"><div><span class="metric" id="total-count">28</span><span class="small">заданий</span></div><div><span class="metric">A0–A1</span><span class="small">уровень</span></div><div><span class="metric">1 балл</span><span class="small">за ответ</span></div></div>
+  <div class="mode-pick"><span class="mode-title">Режим диктанта</span><label><input type="radio" name="mode" value="translate" checked> Перевод с русского</label><label><input type="radio" name="mode" value="listen"> Диктант на слух</label></div><p id="voice-status" class="hint" role="status" hidden></p><ol class="instructions"><li>Переведите русское выражение или прослушайте французскую фразу.</li><li>Пишите французский ответ полностью. Числа пишите словами. Акценты важны; конечная пунктуация не оценивается.</li><li>После проверки увидите правильный вариант, итоговый балл и ошибки. Числа выбираются случайно из справочника.</li></ol>
+  <button class="primary" id="begin">Начать диктант</button>
+ </section>
+ <section class="panel" id="quiz" hidden tabindex="-1">
+  <div class="progress-detail"><span id="counter"></span><span id="current-score" class="small"></span></div>
+  <div class="progress-track" role="progressbar" aria-label="Прогресс диктанта" aria-valuemin="0" aria-valuemax="28" aria-valuenow="0"><div class="progress-bar" id="bar"></div></div>
+  <div class="label" id="task-label">Переведите на французский</div>
+  <div class="prompt" id="prompt"></div><div class="audio-row" id="audio-row" hidden><button type="button" class="secondary" id="play">Прослушать</button><span class="hint" id="audio-status" role="status">Можно прослушать несколько раз.</span></div>
+  <form id="answer-form" autocomplete="off">
+   <label for="answer">Ваш ответ</label>
+   <input class="answer" id="answer" name="answer" type="text" lang="fr" autocapitalize="off" spellcheck="false" placeholder="Напишите по-французски…" aria-describedby="feedback">
+   <div class="keyboard" id="keyboard" aria-label="Французские символы"></div>
+   <div id="feedback" class="feedback" role="status" aria-live="polite" hidden></div>
+   <div class="actions"><button type="submit" class="primary" id="check">Проверить</button><button type="button" class="secondary" id="skip">Пропустить</button><button type="button" class="primary" id="next" hidden>Следующее задание</button></div>
+  </form>
+ </section>
+ <section class="panel" id="result" hidden tabindex="-1">
+  <div class="score-row"><div class="score-circle" id="circle"><div id="percent"></div></div><div class="score-text"><p class="label">Résultats</p><h2 id="score-title"></h2><p id="score-description"></p></div></div>
+  <h2 id="review-title">Работа над ошибками</h2><div class="review" id="review"></div>
+  <div class="actions"><button class="primary" id="retry" hidden>Повторить ошибки</button><button class="secondary" id="restart">Пройти заново</button></div>
+ </section>
+</main>
+<footer class="footer"><span>MON FRANÇAIS</span><span>Самостоятельная практика · Диктант 02</span></footer>
+<script>
+'use strict';
+const WORDS = [["Имя (с артиклем)","le prénom"],["Фамилия (с артиклем)","le nom de famille"],["Возраст (с артиклем)","l’âge"],["Один год","un an"],["Страна (с артиклем)","le pays"],["Город (с артиклем)","la ville"],["Жить, проживать (инфинитив)","habiter"],["Мне 15 лет.","J’ai quinze ans."],["Сколько тебе лет?","Quel âge as-tu ?",["Quel âge as-tu ?","Tu as quel âge ?","Quel âge est-ce que tu as ?"]],["Сколько вам лет?","Quel âge avez-vous ?",["Quel âge avez-vous ?","Vous avez quel âge ?","Quel âge est-ce que vous avez ?"]],["Ему 20 лет.","Il a vingt ans."],["Ей 23 года.","Elle a vingt-trois ans."],["Сколько ему лет?","Quel âge a-t-il ?",["Quel âge a-t-il ?","Il a quel âge ?","Quel âge est-ce qu’il a ?"]],["Сколько ей лет?","Quel âge a-t-elle ?",["Quel âge a-t-elle ?","Elle a quel âge ?","Quel âge est-ce qu’elle a ?"]],["Где ты живёшь?","Où habites-tu ?",["Où habites-tu ?","Où tu habites ?","Tu habites où ?","Où est-ce que tu habites ?"]],["Я живу в Париже.","J’habite à Paris."]].map(([prompt,answer,variants])=>({prompt,answer,variants:variants||[answer]}));
+const NUMBERS = [[1,"un",["un"]],[2,"deux",["deux"]],[3,"trois",["trois"]],[4,"quatre",["quatre"]],[5,"cinq",["cinq"]],[6,"six",["six"]],[7,"sept",["sept"]],[8,"huit",["huit"]],[9,"neuf",["neuf"]],[10,"dix",["dix"]],[11,"onze",["onze"]],[12,"douze",["douze"]],[13,"treize",["treize"]],[14,"quatorze",["quatorze"]],[15,"quinze",["quinze"]],[16,"seize",["seize"]],[17,"dix-sept",["dix-sept"]],[18,"dix-huit",["dix-huit"]],[19,"dix-neuf",["dix-neuf"]],[20,"vingt",["vingt"]],[21,"vingt et un",["vingt et un","vingt-et-un"]],[22,"vingt-deux",["vingt-deux"]],[23,"vingt-trois",["vingt-trois"]],[24,"vingt-quatre",["vingt-quatre"]],[25,"vingt-cinq",["vingt-cinq"]],[26,"vingt-six",["vingt-six"]],[27,"vingt-sept",["vingt-sept"]],[28,"vingt-huit",["vingt-huit"]],[29,"vingt-neuf",["vingt-neuf"]],[30,"trente",["trente"]],[40,"quarante",["quarante"]],[50,"cinquante",["cinquante"]],[60,"soixante",["soixante"]],[31,"trente et un",["trente et un","trente-et-un"]],[42,"quarante-deux",["quarante-deux"]],[56,"cinquante-six",["cinquante-six"]]].map(([n,answer,variants])=>({n,prompt:'Число '+n+' (словами)',answer,variants}));
+function makeQuestions(){return [...WORDS,...shuffle(NUMBERS.filter(x=>x.n<=9)).slice(0,3),...shuffle(NUMBERS.filter(x=>x.n>=10&&x.n<=20)).slice(0,4),...shuffle(NUMBERS.filter(x=>x.n>=21&&x.n<=30)).slice(0,3),...shuffle(NUMBERS.filter(x=>x.n>30)).slice(0,2)];}
+function normalize(value){return value.normalize('NFC').toLocaleLowerCase('fr').replace(/[’‘ʼ]/g,"'").replace(/[‐‑–—]/g,'-').trim().replace(/[.?!…]+$/u,'').trim().replace(/\s+/gu,' ').replace(/\s*'\s*/gu,"'").replace(/\s*-\s*/gu,'-').replace(/,/gu,' ').replace(/\s+/gu,' ').trim();}
+function isCorrect(item,value){return normalize(value)!=='' && item.variants.some(v=>normalize(v)===normalize(value));}
+function shuffle(items){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a;}
+if(typeof module!=='undefined')module.exports={WORDS,NUMBERS,makeQuestions,normalize,isCorrect,shuffle};
+if(typeof document!=='undefined'){
+ const $=id=>document.getElementById(id);
+ const sections=['start','quiz','result'];
+ let questions=[],results=[],index=0,locked=false,lastWrong=[],mode='translate',voice=null; const synth=window.speechSynthesis; function frenchVoice(){return synth?.getVoices().filter(v=>v.lang.toLowerCase().startsWith('fr')).sort((a,b)=>Number(b.lang==='fr-FR')-Number(a.lang==='fr-FR'))[0]||null;} function stopAudio(){if(synth)synth.cancel();} function speak(){if(!synth||!voice)return;stopAudio();const u=new SpeechSynthesisUtterance(questions[index].answer);u.voice=voice;u.lang=voice.lang;u.rate=.8;u.onstart=()=>{$('audio-status').textContent='Воспроизведение…';};u.onend=()=>{$('audio-status').textContent='Можно прослушать ещё раз.';};u.onerror=()=>{$('audio-status').textContent='Не удалось воспроизвести. Проверьте голос на устройстве или начните заново в режиме перевода.';};synth.speak(u);}
+ function show(name){for(const id of sections)$(id).hidden=id!==name;$(name).focus({preventScroll:true});}
+ function start(items){stopAudio();questions=shuffle(items);results=[];index=0;locked=false;show('quiz');render();}
+ function render(){
+  locked=false;
+  $('counter').textContent='Задание '+(index+1)+' из '+questions.length;
+  $('current-score').textContent='Верно: '+results.filter(x=>x.correct).length;
+  $('bar').style.width=(index/questions.length*100)+'%';
+  document.querySelector('.progress-track').setAttribute('aria-valuemax',questions.length);
+  document.querySelector('.progress-track').setAttribute('aria-valuenow',index);
+  stopAudio();$('task-label').textContent=mode==='listen'?'Запишите услышанное':'Переведите на французский';$('prompt').textContent=mode==='listen'?'Écoutez et écrivez.':questions[index].prompt;$('audio-row').hidden=mode!=='listen';$('audio-status').textContent='Можно прослушать несколько раз.';
+  $('answer').value='';$('answer').readOnly=false;$('feedback').hidden=true;$('feedback').replaceChildren();
+  $('check').hidden=false;$('skip').hidden=false;$('next').hidden=true;
+  document.querySelectorAll('.key').forEach(k=>k.disabled=false);
+  $('answer').focus({preventScroll:true});
+ }
+ function check(skipped=false){
+  if(locked)return;
+  const value=$('answer').value.trim();if(!value&&!skipped){$('answer').focus();return;}
+  const item=questions[index],correct=!skipped&&(mode==='listen'&&!('n' in item)?normalize(value)===normalize(item.answer):isCorrect(item,value));
+  results.push({item,value,correct,skipped});stopAudio();locked=true;$('answer').readOnly=true;
+  $('check').hidden=true;$('skip').hidden=true;$('next').hidden=false;
+  $('next').textContent=index===questions.length-1?'Посмотреть результат':'Следующее слово';
+  document.querySelectorAll('.key').forEach(k=>k.disabled=true);
+  const feedback=$('feedback');feedback.className='feedback '+(correct?'good':'bad');feedback.hidden=false;
+  const title=document.createElement('strong');title.textContent=correct?'Правильно!':skipped?'Задание пропущено':'Неверно';feedback.append(title);
+  const detail=document.createElement('span');detail.textContent=(correct?'Верный ответ: ':'Правильный ответ: ')+item.answer;feedback.append(detail);
+  $('current-score').textContent='Верно: '+results.filter(x=>x.correct).length;
+  $('bar').style.width=((index+1)/questions.length*100)+'%';
+  document.querySelector('.progress-track').setAttribute('aria-valuenow',index+1);$('next').focus({preventScroll:true});
+ }
+ function next(){if(!locked)return;index++;if(index===questions.length){finish();}else render();}
+ function finish(){stopAudio();
+  const score=results.filter(x=>x.correct).length,total=results.length,pct=Math.round(score/total*100);
+  lastWrong=results.filter(x=>!x.correct).map(x=>x.item);
+  $('circle').style.setProperty('--pct',pct+'%');$('percent').textContent=pct+'%';
+  $('score-title').textContent=score+' / '+total+' баллов';
+  $('score-description').textContent=score===total?'Отлично! Все ответы верны.':pct>=70?'Хороший результат! Повторите пропущенные выражения и ошибки.':'Повторите слова и попробуйте ещё раз.';
+  $('review-title').textContent=lastWrong.length?'Работа над ошибками':'Все задания выполнены верно!';
+  $('review').replaceChildren();
+  for(const entry of results.filter(x=>!x.correct)){
+   const row=document.createElement('article');row.className='review-item';
+   for(const [cls,content] of [['r-prompt',entry.item.prompt],['r-given','Ваш ответ: '+(entry.skipped?'пропущено':entry.value)],['r-correct','Правильно: '+entry.item.answer]]){
+    const div=document.createElement('div');div.className=cls;div.textContent=content;row.append(div);
+   }$('review').append(row);
+  }
+  $('retry').hidden=lastWrong.length===0;show('result');
+ }
+ $('total-count').textContent=makeQuestions().length;
+ for(const char of ['à','â','ç','é','è','ê','ë','î','ï','ô','ù','û','ü','œ','’']){
+  const btn=document.createElement('button');btn.type='button';btn.className='key';btn.textContent=char;btn.setAttribute('aria-label','Вставить '+char);
+  btn.addEventListener('click',()=>{if(locked)return;const input=$('answer');const pos=input.selectionStart??input.value.length,end=input.selectionEnd??pos;input.setRangeText(char,pos,end,'end');input.focus();});$('keyboard').append(btn);
+ }
+ $('begin').addEventListener('click',()=>{mode=document.querySelector('input[name=mode]:checked').value;voice=frenchVoice();if(mode==='listen'&&!voice){$('voice-status').hidden=false;$('voice-status').textContent='Французский голос не найден на устройстве. Включите французскую озвучку в настройках или выберите перевод.';return;}$('voice-status').hidden=true;start(makeQuestions());});$('play').addEventListener('click',speak);
+ $('answer-form').addEventListener('submit',e=>{e.preventDefault();locked?next():check();});
+ $('skip').addEventListener('click',()=>check(true));$('next').addEventListener('click',next);
+ $('retry').addEventListener('click',()=>start(lastWrong));$('restart').addEventListener('click',()=>{stopAudio();show('start');});
+}
+
+</script>
+</body></html>
